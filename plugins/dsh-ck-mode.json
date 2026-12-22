@@ -1,0 +1,26 @@
+{
+  "name": "dsh-ck-mode",
+  "version": "1.1.0",
+  "title": {
+    "zh": "CK 模式",
+    "en": "CK Mode"
+  },
+  "summary": {
+    "zh": "让模型干活时持续汇报进度：可见的进度提醒、汇报后继续执行，工具调用沿用 PTC 写法。",
+    "en": "Keeps the model reporting progress while it works: visible reminders, continues after a report, and PTC-style tool calls."
+  },
+  "category": "productivity",
+  "tags": [
+    "preset"
+  ],
+  "keywords": [
+    "CK 模式",
+    "进度提醒",
+    "PTC",
+    "预设",
+    "progress",
+    "agent preset"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/hjkl950217/dsh-ck-mode"
+}
